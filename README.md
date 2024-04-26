@@ -1,5 +1,7 @@
 ## Matthias D(eveloper) 👨🏻‍💻
 
+[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=MatthD)](https://github.com/anuraghazra/github-readme-stats)
+
 
 ### About me
 
