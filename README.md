@@ -1,26 +1,23 @@
-## Matthias D(eveloper) 👨🏻‍💻
+## Hi, I’m Matthias Dieudonné
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=MatthD)](https://github.com/anuraghazra/github-readme-stats)
+I’ve been building web products since 2012. I like working close to users and close to the code, whether that means interviewing a customer, pairing with a teammate or profiling an audio pipeline.
 
+`TypeScript`  `Node.js`  `React`  `Vue`  `Rust`  `MongoDB`  `PostgreSQL`
 
-### About me
+### Selected work
 
-French developper pasionnated to learn much about web technologies & OPS too .
-Scalability and concurrency is what I am fighting for
+- **Ava · Real-time captions** — I cut CPU usage by **50%** in a live audio processing module by rewriting it in Rust and connecting it to Node.js through Node-API.
+- **Ankorstore · Frontend architecture** — I led a gradual migration from Vue 2 to Vue 3, introduced TypeScript and moved our builds from Webpack to Vite.
+- **PhantomBuster · Technical leadership** — I led a team of five engineers building a SaaS product with Node.js and React. We used code reviews to work through design decisions together.
 
+### Open source
 
-### My lovely stack ❤️
+**[node-libxml](https://github.com/MatthD/node-libxml)**  
+Native bindings for working with XML in Node.js using libxml2.
 
-- 🔭 I’m currently working on `JavaScript`, `TypeScript`,  `Node`
-- 💻 Love & have practice on many NoSQL database such as `redis`, `mongodb`, `elasticsearch`
-- 🌱 I’m currently learning functionnal programming, RxJs, Ramda
-- ⚡ Fun fact: `0.1+0.2 !== 0.3`
+**[vite-plugin-build-monitoring](https://github.com/ankorstore/vite-plugin-build-monitoring)**  
+A Vite plugin I built to catch memory spikes and unexpected growth in bundles and dependencies during CI builds.
 
-Sometimes i am using [gitlab too](https://gitlab.com/users/MatthD1/activity) and my [npm is here](https://www.npmjs.com/~matthd) 
+---
 
-![technos](https://github.com/MatthD/MatthD/raw/master/techs.png)
-
-![supercat](https://github.com/MatthD/MatthD/raw/master/supercat.png)
-
-
-
+[LinkedIn](https://www.linkedin.com/in/matthias-dieudonne-b9504296/) · [npm](https://www.npmjs.com/~matthd) · [GitLab](https://gitlab.com/users/MatthD1/activity) &nbsp; · &nbsp; France · French & English
