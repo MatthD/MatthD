@@ -15,6 +15,9 @@ I’ve been building web products since 2012. I like working close to users and 
 **[node-libxml](https://github.com/MatthD/node-libxml)**  
 Native bindings for working with XML in Node.js using libxml2.
 
+**[roleScout](https://github.com/MatthD/rolescout)**  
+Cross-platform AI job-matching app (Tauri v2, Rust, Nuxt 3, Supabase)
+
 **[vite-plugin-build-monitoring](https://github.com/ankorstore/vite-plugin-build-monitoring)**  
 A Vite plugin I built to catch memory spikes and unexpected growth in bundles and dependencies during CI builds.
 
